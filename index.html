@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raksha Bandhan ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ffd6e7, #fff0f5);
+      text-align: center;
+      color: #5a2940;
+    }
+
+    .container {
+      padding: 35px 20px;
+    }
+
+    h1 {
+      font-size: 35px;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 25px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    button {
+      background: #ff4f81;
+      color: white;
+      border: none;
+      padding: 15px 25px;
+      border-radius: 30px;
+      font-size: 18px;
+      cursor: pointer;
+      margin: 20px;
+    }
+
+    #surprise {
+      display: none;
+    }
+
+    .photos {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 25px;
+    }
+
+    .photos img {
+      width: 280px;
+      max-width: 90%;
+      border-radius: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .heart {
+      font-size: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="heart">❤️</div>
+
+    <h1>Happy Raksha Bandhan</h1>
+
+    <h2>To My Amazing Sister 🫶</h2>
+
+    <p>
+      Raksha Bandhan is not just about a Rakhi,
+      it's about the beautiful bond we share.
+    </p>
+
+    <button onclick="openSurprise()">
+      Open Your Surprise 🎁
+    </button>
+
+    <div id="surprise">
+
+      <h2>For You, Didi ❤️</h2>
+
+      <p>
+        You are one of the most special people in my life.
+        Thank you for always being there for me.
+        I'm really lucky to have you as my sister. 🫶
+      </p>
+
+      <div class="photos">
+
+        <!-- CHANGE THESE FILENAMES -->
+        <img src="photo1.jpg" alt="Our memory">
+        <img src="photo2.jpg" alt="Our memory">
+        <img src="photo3.jpg" alt="Our memory">
+
+      </div>
+
+      <h2>Forever Brother & Sister 🤝❤️</h2>
+
+      <p>
+        No matter how much we fight or tease each other,
+        you'll always be my sister and I'll always be your brother. ❤️
+      </p>
+
+    </div>
+
+  </div>
+
+  <script>
+    function openSurprise() {
+      document.getElementById("surprise").style.display = "block";
+      window.scrollTo({
+        top: document.getElementById("surprise").offsetTop,
+        behavior: "smooth"
+      });
+    }
+  </script>
+
+</body>
+  </html>
