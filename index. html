@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raksha Bandhan ❤️</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ffe4ec, #fff5d7);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 500px;
+      padding: 35px 20px;
+    }
+
+    .rakhi {
+      font-size: 70px;
+      animation: float 2s infinite ease-in-out;
+    }
+
+    h1 {
+      color: #d6336c;
+      font-size: 38px;
+      margin: 15px 0;
+    }
+
+    h2 {
+      color: #7b3f61;
+    }
+
+    p {
+      color: #555;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    button {
+      border: none;
+      padding: 15px 28px;
+      border-radius: 30px;
+      background: #d6336c;
+      color: white;
+      font-size: 17px;
+      cursor: pointer;
+      margin-top: 20px;
+      box-shadow: 0 6px 15px #0002;
+    }
+
+    button:active {
+      transform: scale(0.95);
+    }
+
+    #surprise {
+      display: none;
+      margin-top: 30px;
+      animation: appear 1s ease;
+    }
+
+    .heart {
+      font-size: 45px;
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-12px);
+      }
+    }
+
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: scale(0.8);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="rakhi">🎀</div>
+
+    <h1>Happy Raksha Bandhan ❤️</h1>
+
+    <h2>To My Amazing Sister</h2>
+
+    <p>
+      You are not just my sister,
+      you are one of the most special people in my life.
+      Thank you for always being there for me. 🫶
+    </p>
+
+    <button onclick="openSurprise()">
+      🎁 Open Your Surprise
+    </button>
+
+    <div id="surprise">
+      <div class="heart">❤️ 🥹 ❤️</div>
+
+      <h2>A Little Message For You</h2>
+
+      <p>
+        No matter how much we tease each other,
+        fight over silly things, or annoy each other...
+        you'll always be my special sister. ❤️
+      </p>
+
+      <p>
+        I hope this Raksha Bandhan becomes a beautiful
+        memory for both of us. 🎀
+      </p>
+
+      <h2>Forever My Sister ❤️</h2>
+    </div>
+
+  </div>
+
+  <script>
+    function openSurprise() {
+      document.getElementById("surprise").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
